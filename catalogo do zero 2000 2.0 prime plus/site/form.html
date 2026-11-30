@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Obra</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+
+    <div class="form-page-container">
+        
+        <header class="header">
+            <h1 class="titulo">Cadastrar Personagem</h1>
+            <a href="index.html" class="btn-voltar">← Voltar ao Catálogo</a>
+        </header>
+
+
+        <main class="content">
+            <form id="meuFormulario" class="formulario-cadastro">
+            
+            <div class="input-grupo">
+                <label for="titulo">Título da obra</label>
+                <input type="text" id="titulo" placeholder="Título" required>
+            </div>
+            <div class="input-grupo">
+                <label for="imagem">URL da Imagem</label>
+                <input type="text" id="imagem" placeholder="https://..." required>
+            </div>
+            <div class="input-grupo">
+                <label for="descricao">Descrição da Imagem (alt)</label>
+                <textarea id="descricao" placeholder="Descrição acessível da imagem"></textarea>
+            </div>
+            <div class="input-grupo">
+                <label for="paragrafo">Texto/Descrição da Obra</label>
+                <textarea id="paragrafo" placeholder="Texto descritivo"></textarea>
+            </div>
+                <button type="submit" class="btn-enviar">Cadastrar Obra</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="scriptForm.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html> <!---ensina navegador a exibir página html corretamente---->
+<html lang="en"> <!---ensina que é uma pagina web e identifica a lingua usada-->
+<head> <!---metadados: info sobre info-->
+    <meta charset="UTF-8"> <!---conjunto de caracteres-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!---tamanho inicial da tela-->
+    <title> Catálogo de webart do 2º ano - 2026</title> <!---titulo da aba-->
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body> <!---tudo o que aparece na tela-->
+
+    <div class="page-container">
+
+        <header class="header">
+            <h1 class="titulo">Catálogo DC</h1>
+            <a href="form.html" class="btn-voltar">← Obras</a>
+        </header>
+
+        <!-- Content (Conteúdo / Catálogo) -->
+        <main class="content">
+            <div id="colecao"></div>
+        </main>
+        <!-- Header -->
+
+        <!-- Sub Navi (Banner / Carrossel) -->
+        <aside class="sub-navi">
+            <div class="banner-carousel">
+                <div class="banner-slides">
+                    <img src="Banner Catalogo.jpg" class="slide active" alt="Banner 1">
+                    <img src="banner 2C.jpg" class="slide" alt="Banner 2">
+                    <img src="banner 3C.jpg" class="slide" alt="Banner 3">
+                </div>
+                <div class="banner-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Context -->
+        <section class="context">
+            <p>Site feito de fã para fã da Detective Comics</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 - Um Catálogo</p>
+        </footer>
+
+    </div>
+
+    <script src="index.js"></script>
+    <script src="banner.js"></script>
+</body>
+</html>
